@@ -1,0 +1,23 @@
+{
+  "name": "stellarquest",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Proof of Knowledge: Stellar Quest — a gamified way to learn Stellar blockchain concepts.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev": "pnpm --filter @stellarquest/web dev",
+    "build": "pnpm --filter @stellarquest/web build",
+    "lint": "pnpm --filter @stellarquest/web lint",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "pnpm --filter @stellarquest/web typecheck",
+    "test": "pnpm --filter @stellarquest/web test"
+  },
+  "devDependencies": {
+    "prettier": "^3.4.2"
+  }
+}
