@@ -38,6 +38,11 @@ Requirements: Node 22+, [pnpm](https://pnpm.io) 9+. See the root
 
 Branch off `develop` (not `main`) for day-to-day work.
 
+`main` is a protected branch: changes land via a PR (from `develop`) that
+must pass CI and the PR-target-branch check — no force-pushes or branch
+deletion. Approvals aren't required, so a maintainer can merge as soon as
+checks are green.
+
 ## Commits
 
 This project uses [Conventional Commits](https://www.conventionalcommits.org/):
