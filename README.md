@@ -22,7 +22,7 @@ Instead of reading documentation, you complete missions.
 
 ## Getting started
 
-Requirements: **Node 20+**, **[pnpm](https://pnpm.io) 9+**.
+Requirements: **Node 22+**, **[pnpm](https://pnpm.io) 9+**.
 
 ```bash
 git clone https://github.com/paul-motron/proof-of-knowledge-stellar-quest.git

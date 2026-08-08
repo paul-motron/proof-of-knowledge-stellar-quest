@@ -14,7 +14,7 @@ pnpm install
 pnpm dev   # runs the web app at http://localhost:3000
 ```
 
-Requirements: Node 20+, [pnpm](https://pnpm.io) 9+. See the root
+Requirements: Node 22+, [pnpm](https://pnpm.io) 9+. See the root
 [`README.md`](./README.md) for the full setup guide.
 
 ## Before you start

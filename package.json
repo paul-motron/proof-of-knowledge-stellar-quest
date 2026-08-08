@@ -5,7 +5,7 @@
   "description": "Proof of Knowledge: Stellar Quest — a gamified way to learn Stellar blockchain concepts.",
   "license": "MIT",
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "packageManager": "pnpm@9.15.0",
   "scripts": {
