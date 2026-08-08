@@ -4,6 +4,5 @@ export const siteConfig = {
   shortName: "Stellar Quest",
   description:
     "A gamified way to learn Stellar blockchain concepts — quests, puzzles, and real on-chain missions across a galaxy of planets.",
-  // TODO: update once the repo is published under its real GitHub org/name.
-  githubUrl: "https://github.com/stellar-drips/stellarquest",
+  githubUrl: "https://github.com/paul-motron/proof-of-knowledge-stellar-quest",
 };

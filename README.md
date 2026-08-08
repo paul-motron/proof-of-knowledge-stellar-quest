@@ -7,9 +7,6 @@ badges, and Stellar-based rewards.
 
 Instead of reading documentation, you complete missions.
 
-This project is being built in the open, milestone by milestone, for
-eventual publication through [Stellar Drips Wave](https://stellar.org).
-
 > **Status:** Milestone 1 — Foundation & Landing Experience. See
 > [`docs/ROADMAP.md`](./docs/ROADMAP.md) for what's shipped and what's next.
 
@@ -28,8 +25,8 @@ eventual publication through [Stellar Drips Wave](https://stellar.org).
 Requirements: **Node 20+**, **[pnpm](https://pnpm.io) 9+**.
 
 ```bash
-git clone <repo-url>
-cd stellarquest
+git clone https://github.com/paul-motron/proof-of-knowledge-stellar-quest.git
+cd proof-of-knowledge-stellar-quest
 pnpm install
 pnpm dev
 ```

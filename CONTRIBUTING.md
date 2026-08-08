@@ -8,8 +8,8 @@ issue about the docs themselves.
 ## Getting set up
 
 ```bash
-git clone <repo-url>
-cd stellarquest
+git clone https://github.com/paul-motron/proof-of-knowledge-stellar-quest.git
+cd proof-of-knowledge-stellar-quest
 pnpm install
 pnpm dev   # runs the web app at http://localhost:3000
 ```
