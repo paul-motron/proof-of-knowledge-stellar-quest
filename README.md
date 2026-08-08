@@ -24,8 +24,7 @@ a core Stellar concept, and complete quests that combine short lessons,
 interactive puzzles, quizzes, and **real blockchain actions** — earning XP,
 badges, and Stellar-based rewards along the way.
 
-It's built in the open, milestone by milestone, for eventual publication
-through [Stellar Drips Wave](https://stellar.org).
+It's built in the open, milestone by milestone.
 
 > **Status:** Milestone 1 — Foundation & Landing Experience is shipped.
 > See [`docs/ROADMAP.md`](./docs/ROADMAP.md) for what's live today and
