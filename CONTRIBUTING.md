@@ -76,6 +76,10 @@ you're unsure what to write.
 
 ## Pull requests
 
+- **Target `develop`**, not `main` — GitHub may pre-fill `main` as the
+  base branch; change it before requesting review. A CI check
+  (`pr-target-branch.yml`) fails PRs opened directly against `main`.
+  `main` only moves via a `develop` → `main` release merge.
 - Keep PRs scoped to one thing — a new feature, one bug fix, or a docs
   change, not a mix.
 - Link the issue it addresses, if any.

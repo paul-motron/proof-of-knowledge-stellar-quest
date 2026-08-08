@@ -1,0 +1,22 @@
+name: PR target branch
+
+# Contributors should branch off `develop` and open PRs against `develop` —
+# `main` only moves via a develop -> main release merge (see CONTRIBUTING.md
+# and .github/PULL_REQUEST_TEMPLATE.md). This fails fast, with a clear
+# message, if a PR is opened straight against `main` from anywhere else.
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+    branches: [main]
+
+jobs:
+  check-base-branch:
+    name: Require develop -> main (or reject)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify this isn't a direct PR into main
+        if: github.head_ref != 'develop'
+        run: |
+          echo "::error::PRs should target 'develop', not 'main'. Please change this PR's base branch to 'develop' (main only receives merges from develop as a release)."
+          exit 1
